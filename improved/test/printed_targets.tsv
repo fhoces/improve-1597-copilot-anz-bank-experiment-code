@@ -1,0 +1,19 @@
+item	value	place in the paper
+mean_time_control	30.98	Table 1, Total_Time_Spent, Mean, first column (page 6)
+mean_time_copilot	17.86	Table 1, Total_Time_Spent, Mean, second column (page 6)
+improvement_formula_box	42.34	Formula box, page 11
+improvement_text	42.36	Section 4.9.1 text (page 11) and conclusion
+t3_beginner	20.07,9.58,52.27	Table 3, page 10
+t3_intermediate	28.60,16.70,41.6	Table 3, page 10
+t3_advanced	39.82,23.70,40.48	Table 3, page 10
+collected	200	Section 4.6 and 4.7
+duplicates	6	Section 4.7
+unsolved	22	Section 4.7
+kept	172	Section 4.7
+t1_proficiency	10,4,40,22,6|9,3,51,22,5	Table 1, Python_Proficiency, Control | Copilot
+t1_debugging	24,26,19,13,0|48,19,13,8,2	Table 1, Debugging_Time_Ratio, Control | Copilot
+t1_difficulty	11,52,15,4|11,59,14,6	Table 1, Difficulty_Level, Control | Copilot
+w_time	22,26,0.001,less	Table 2, Total_Time_Spent: n, W, p, H1 side
+w_unit	17,98,0.060,greater	Table 2, Unit_Test_Success_Ratio
+w_bugs	17,0,0.033,less	Table 2, Bugs
+w_smells	17,10,0.007,less	Table 2, Code_Smells

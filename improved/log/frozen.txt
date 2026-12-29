@@ -1,0 +1,88 @@
+FROZEN NOTE, study 1597, "The Impact of AI Tool on Engineering at ANZ Bank: An Empirical Study on GitHub Copilot within
+Corporate Environment" (S. Chatterjee, C. L. Liu, G. Rowland, T. Hogarth, 2024; arXiv 2402.05636 version 2 of 17 April 2024).
+Written Tue Dec 29 02:45:32 PST 2026 (clock from `date`), before any code of this build was written or run.
+
+WHAT THIS BUILD IS
+Route 3: code alone, written from the paper. The data are the bank's internal records of the experiment (per-challenge
+surveys, unit test runs, SonarQube output); nothing is published (searches in log/search.txt). The code runs here only on
+made-up files. Made-up data never give a number of the paper and nothing they give is compared with the paper's numbers.
+Level sought: 4, mark "our code, never run on the authors' data".
+
+MAIN NUMBER AND ITS PLACE
+Section 4.9.1 and the formula box at the top of page 11: Overall Productivity Improvement
+= ((mean Total_Time_Spent, Control) - (mean Total_Time_Spent, Copilot)) / (mean, Control) * 100
+= ((30.98 - 17.86) / 30.98) * 100 = 42.34 percent (formula box); "42.36%" in the text (page 11 and the conclusion).
+Means from Table 1 (pages 6 and 7), over the 172 data points kept (section 4.7): 82 Control, 90 Copilot (sums of the
+Table 1 counts).
+The test of the paper: Table 2 (pages 9 and 10), Wilcoxon signed rank, one sided, alpha 0.05:
+Total_Time_Spent n 22, W 26, p 0.001; Unit_Test_Success_Ratio n 17, W 98, p 0.060; Bugs n 17, W 0, p 0.033;
+Code_Smells n 17, W 10, p 0.007; Vulnerabilities not tested (only 1 non-zero data point).
+Side numbers: Table 3 (page 10) by proficiency (Beginner incl. Novice, Intermediate, Advanced incl. Expert):
+20.07/9.58 52.27%; 28.60/16.70 41.6%; 39.82/23.70 40.48%. Unit test success "12.86% more" for Copilot (page 12).
+
+Match rule (for a future run on the real data; not used on made-up data): within 4 percent in levels and the same
+direction; AND, when the number has one or two digits or the band would also pass a wrong variant or "no effect", it must
+round to the printed digits. Both conditions hold together. For the percent: 42.34 (or 42.36) to two decimals.
+
+STEP CHECKS ON PRINTED VALUES (test/ only, no level; improvement answer 19, precedent 295)
+(a) 42.34 from the Table 1 means. (b) Table 3 percents from its printed means. (c) 200 - 6 - 22 = 172 and the Table 1 counts
+of each block sum to 82 and 90. (d) Table 2 p-values from the printed n and W, under the convention frozen below
+(no ties assumed, since the tie structure is not printed): only a diagnostic of which convention the authors may have used.
+
+INPUTS (none public; the code reads three files whose column names are mapped in code/settings.json)
+1. surveys.csv: one row per Week 3 / Week 4 challenge survey submitted (section 4.2; 200 rows, section 4.6). Columns as the
+   paper names its variables: Participant_ID, Submitted_At, Week (3 or 4), Problem_ID (1 to 12), Solved (Yes/No),
+   Total_Time_Spent (minutes, self-reported), Python_Proficiency (Beginner, Novice, Intermediate, Advanced, Expert),
+   Debugging_Time_Ratio (0-20%, ..., 81-100%), Difficulty_Level (Very Easy, Easy, Medium, Hard).
+2. assignment.csv: Participant_ID, Half (A or B): the random split in half of those who sent the baseline survey (page 4).
+3. quality.csv: Participant_ID, Problem_ID, Unit_Test_Success_Ratio, Bugs, Code_Smells, Vulnerabilities: unit test scripts
+   and SonarQube ("Sonar way") run on the submitted code (sections 4.3, 4.6). Blank when no result.
+
+CHOICES THE PAPER LEAVES OPEN (switch name = option chosen; why). All in code/settings.json, listed in out/choices.tsv.
+- duplicate_keep = "first": the paper removes 6 duplicates, "a participant submitted two surveys for the same coding
+  problem" (4.7), and does not say which copy stays. First submission by Submitted_At: the answer closest to the work.
+  Other options: "last".
+- unsolved_source = "survey": the 22 points "where participants could not solve the problems" (4.7) are read from the
+  survey's Solved answer; the grading of correctness (4.4) is the other option ("grading", a column Graded_Correct).
+  The paper places the removal in its survey data summary, so the survey answer is taken.
+- clean_order = "duplicates_then_unsolved": the order of the paper's text (4.7).
+- arm_source = "design": the arm of a row comes from Half and Week: the half named in week3_control_half is Control in
+  week 3 and Copilot in week 4; the other half the reverse (page 4). Other option "column" (a Group column in the survey).
+- week3_control_half = "A": which half started as Control is not printed; the choice only labels the halves.
+- outliers: kept, as stated ("not excluded", page 8). Not a switch.
+- percent_unit = "data_point": the formula uses the means of Table 1, which are over data points (172), not participants.
+  Other option "participant" (diagnostic only).
+- pair_unit = "participant": the paper says the two groups "consists same set of users" (4.8) and pairs them, but does not
+  say how. A pair is one participant: the mean of that participant's kept data points in Control against the mean in
+  Copilot, for participants with at least one kept point in each arm. Reason: it is the only unit the paper's reason for
+  the signed rank test names; problems cannot pair, since a problem is solved in one week only. Other option "problem".
+- pair_summary = "mean": within a participant and arm, the mean (the paper's statistic everywhere). Other option "median".
+- difference = Copilot minus Control. alternative: "less" for Total_Time_Spent, Bugs, Code_Smells, Vulnerabilities;
+  "greater" for Unit_Test_Success_Ratio (Table 2 hypotheses; stated, not a switch).
+- W convention = sum of the ranks of the positive differences (Copilot minus Control), the V of R's wilcox.test. Not
+  printed in the paper; W 0 for Bugs and W 26 against n 22 fit this convention (small W when Copilot is lower).
+- zero_method = "wilcox": zero differences dropped before ranking (R's default). Other option "pratt".
+- p_method = "auto": exact distribution when n < 50 and no ties or zeros, else normal approximation with tie correction
+  and continuity correction (R's default; the software is not named). Other options "exact", "normal".
+- quality_rows = "cleaned": the quality tests use the same 172 kept rows (4.7: "used for all the statistical analysis").
+  Other option "all".
+- min_nonzero_for_test = 5: a quality metric with fewer non-zero values is not tested (paper: 1 non-zero point, "not
+  enough data"; the cut-off is ours).
+- proficiency_merge: Novice into Beginner, Expert into Advanced for Table 3 (page 10, stated).
+- unit_test_diff = "relative": "12.86% more success ratio" is read as (Copilot mean - Control mean) / Control mean * 100.
+  Other option "points" (difference of means in percentage points). The paper's wording allows both.
+
+TESTS THAT MUST FAIL (planted errors, test/planted.py; each must make test/test_all.py fail)
+P1 wrong filter: unsolved rows kept. P2 wrong aggregation: percent taken over Copilot's mean, or medians. P3 wrong arm:
+week 4 not reversed. P4 wrong merge key: quality joined on Problem_ID only. P5 wrong pairing: test run unpaired on rows.
+
+MADE-UP FILES
+test/make_fake.py writes the three files with the shapes above: 200 survey rows, about 110 participants, most with one to
+three surveys, some with surveys in both weeks; 6 duplicate pairs and 22 unsolved rows planted; blanks in time for some
+unsolved rows; quality rows missing for some solutions. Shares of proficiency and difficulty are round numbers of ours, and
+the time effect of the generator is set by us; no printed result (means, percents, W, p) is in the generator or its files.
+
+WHAT I HAD SEEN BEFORE THIS NOTE
+The paper's numbers above; the triage's recomputation of exact one-sided p from printed n and W (time 0.00025, unit test
+0.847 lower / 0.164 upper, bugs 0.000008, smells 0.00033); and my own mental arithmetic, before freezing, that the normal
+approximation with continuity correction for n 22, W 26 gives about 0.0006 (rounds to 0.001). No code had run.

@@ -1,0 +1,173 @@
+Participant_ID,Submitted_At,Week,Problem_ID,Solved,Total_Time_Spent,Python_Proficiency,Debugging_Time_Ratio,Difficulty_Level,Half,Arm
+P320,07/10/2023 13:03,3,6,Yes,20,Intermediate,21-40%,Easy,A,Control
+P903,07/10/2023 17:07,3,1,Yes,5,Intermediate,61-80%,Easy,B,Copilot
+P549,07/10/2023 18:08,3,6,Yes,32,Intermediate,21-40%,Easy,A,Control
+P468,07/10/2023 19:29,3,2,Yes,17,Intermediate,21-40%,Medium,B,Copilot
+P939,07/10/2023 21:19,3,4,Yes,15,Intermediate,41-60%,Easy,B,Copilot
+P158,07/10/2023 22:09,3,5,Yes,27,Advanced,41-60%,Easy,B,Copilot
+P275,07/11/2023 00:49,3,5,Yes,6,Intermediate,0-20%,Easy,A,Control
+P275,07/11/2023 01:08,3,2,Yes,13,Intermediate,0-20%,Medium,A,Control
+P564,07/11/2023 01:28,3,5,Yes,5,Intermediate,0-20%,Easy,A,Control
+P528,07/11/2023 01:49,3,3,Yes,29,Novice,0-20%,Easy,A,Control
+P971,07/11/2023 04:04,3,6,Yes,18,Expert,0-20%,Easy,B,Copilot
+P475,07/11/2023 07:31,3,6,Yes,9,Intermediate,21-40%,Easy,A,Control
+P370,07/11/2023 09:00,3,5,Yes,8,Intermediate,0-20%,Easy,B,Copilot
+P769,07/11/2023 10:48,3,4,Yes,7,Advanced,0-20%,Easy,B,Copilot
+P266,07/11/2023 16:42,3,4,Yes,11,Advanced,21-40%,Easy,B,Copilot
+P562,07/11/2023 17:24,3,4,Yes,10,Intermediate,61-80%,Easy,B,Copilot
+P220,07/11/2023 22:35,3,5,Yes,21,Intermediate,0-20%,Easy,B,Copilot
+P761,07/11/2023 23:11,3,4,Yes,47,Intermediate,0-20%,Easy,A,Control
+P516,07/12/2023 02:19,3,5,Yes,11,Expert,0-20%,Easy,B,Copilot
+P904,07/12/2023 03:22,3,2,Yes,22,Intermediate,0-20%,Medium,B,Copilot
+P626,07/12/2023 03:39,3,1,Yes,46,Intermediate,0-20%,Easy,A,Control
+P864,07/12/2023 08:55,3,1,Yes,41,Intermediate,21-40%,Easy,A,Control
+P438,07/12/2023 21:55,3,5,Yes,49,Beginner,0-20%,Easy,A,Control
+P127,07/12/2023 21:58,3,1,Yes,16,Intermediate,21-40%,Easy,B,Copilot
+P651,07/12/2023 22:21,3,4,Yes,37,Intermediate,0-20%,Easy,A,Control
+P132,07/12/2023 22:42,3,5,Yes,54,Intermediate,21-40%,Easy,A,Control
+P296,07/13/2023 01:16,3,2,Yes,8,Advanced,41-60%,Medium,B,Copilot
+P985,07/13/2023 09:34,3,6,Yes,17,Intermediate,61-80%,Easy,B,Copilot
+P281,07/13/2023 12:51,3,3,Yes,10,Intermediate,41-60%,Easy,B,Copilot
+P670,07/13/2023 14:09,3,5,Yes,25,Beginner,0-20%,Easy,A,Control
+P491,07/13/2023 15:48,3,5,Yes,19,Beginner,0-20%,Easy,B,Copilot
+P351,07/13/2023 17:43,3,6,Yes,23,Advanced,0-20%,Easy,A,Control
+P434,07/13/2023 18:04,3,2,Yes,20,Intermediate,21-40%,Medium,A,Control
+P475,07/13/2023 21:05,3,1,Yes,8,Intermediate,21-40%,Easy,A,Control
+P852,07/13/2023 21:09,3,6,Yes,17,Beginner,41-60%,Easy,A,Control
+P468,07/13/2023 23:00,3,5,Yes,7,Intermediate,21-40%,Easy,B,Copilot
+P345,07/14/2023 02:41,3,5,Yes,3,Intermediate,0-20%,Easy,B,Copilot
+P856,07/14/2023 07:04,3,3,Yes,22,Novice,0-20%,Easy,A,Control
+P712,07/14/2023 09:29,3,3,Yes,6,Intermediate,0-20%,Easy,A,Control
+P667,07/14/2023 10:02,3,1,Yes,15,Novice,41-60%,Easy,B,Copilot
+P470,07/14/2023 10:30,3,5,Yes,3,Advanced,21-40%,Easy,B,Copilot
+P311,07/14/2023 12:56,3,2,Yes,14,Intermediate,0-20%,Medium,A,Control
+P859,07/14/2023 14:12,3,4,Yes,7,Intermediate,0-20%,Easy,A,Control
+P765,07/14/2023 15:01,3,5,Yes,20,Intermediate,21-40%,Easy,A,Control
+P904,07/14/2023 19:16,3,1,Yes,5,Intermediate,0-20%,Easy,B,Copilot
+P914,07/14/2023 19:52,3,5,Yes,8,Beginner,21-40%,Easy,B,Copilot
+P174,07/14/2023 22:57,3,5,Yes,52,Intermediate,0-20%,Easy,A,Control
+P468,07/15/2023 00:47,3,6,Yes,12,Intermediate,41-60%,Easy,B,Copilot
+P903,07/15/2023 02:24,3,4,Yes,12,Intermediate,21-40%,Easy,B,Copilot
+P856,07/15/2023 02:37,3,1,Yes,6,Novice,41-60%,Easy,A,Control
+P782,07/15/2023 04:44,3,5,Yes,25,Intermediate,0-20%,Easy,B,Copilot
+P408,07/15/2023 06:40,3,6,Yes,18,Intermediate,0-20%,Easy,A,Control
+P740,07/15/2023 06:52,3,4,Yes,45,Intermediate,0-20%,Easy,A,Control
+P979,07/15/2023 07:39,3,3,Yes,15,Intermediate,81-100%,Easy,B,Copilot
+P435,07/15/2023 08:03,3,1,Yes,10,Intermediate,0-20%,Easy,B,Copilot
+P470,07/15/2023 08:43,3,6,Yes,8,Advanced,41-60%,Easy,B,Copilot
+P398,07/15/2023 08:54,3,3,Yes,19,Intermediate,21-40%,Easy,A,Control
+P589,07/15/2023 10:22,3,5,Yes,5,Advanced,0-20%,Easy,B,Copilot
+P375,07/15/2023 11:34,3,1,Yes,63,Intermediate,21-40%,Easy,A,Control
+P275,07/15/2023 12:34,3,4,Yes,13,Intermediate,0-20%,Easy,A,Control
+P627,07/15/2023 12:45,3,1,Yes,42,Intermediate,0-20%,Easy,A,Control
+P979,07/15/2023 13:57,3,1,Yes,14,Intermediate,0-20%,Easy,B,Copilot
+P733,07/15/2023 14:10,3,2,Yes,25,Intermediate,21-40%,Medium,A,Control
+P211,07/15/2023 14:23,3,2,Yes,17,Advanced,0-20%,Medium,A,Control
+P790,07/15/2023 14:42,3,4,Yes,28,Intermediate,0-20%,Easy,B,Copilot
+P119,07/15/2023 14:55,3,2,Yes,27,Intermediate,21-40%,Medium,B,Copilot
+P403,07/15/2023 14:57,3,4,Yes,11,Intermediate,41-60%,Easy,A,Control
+P586,07/15/2023 15:34,3,5,Yes,19,Intermediate,0-20%,Easy,B,Copilot
+P250,07/15/2023 15:53,3,6,Yes,8,Intermediate,0-20%,Easy,B,Copilot
+P310,07/15/2023 18:37,3,4,Yes,10,Advanced,21-40%,Easy,B,Copilot
+P553,07/15/2023 18:40,3,1,Yes,49,Beginner,41-60%,Easy,A,Control
+P475,07/15/2023 20:17,3,3,Yes,6,Intermediate,81-100%,Easy,A,Control
+P245,07/15/2023 22:38,3,3,Yes,13,Intermediate,0-20%,Easy,B,Copilot
+P363,07/15/2023 23:24,3,3,Yes,12,Expert,0-20%,Easy,B,Copilot
+P951,07/16/2023 02:49,3,5,Yes,8,Expert,0-20%,Easy,B,Copilot
+P189,07/16/2023 06:34,3,5,Yes,43,Expert,21-40%,Easy,A,Control
+P939,07/16/2023 12:51,3,5,Yes,13,Intermediate,61-80%,Easy,B,Copilot
+P971,07/16/2023 12:56,3,4,Yes,15,Expert,0-20%,Easy,B,Copilot
+P119,07/16/2023 14:24,3,1,Yes,6,Intermediate,0-20%,Easy,B,Copilot
+P620,07/16/2023 16:41,3,3,Yes,15,Expert,0-20%,Easy,A,Control
+P345,07/16/2023 17:39,3,1,Yes,5,Intermediate,0-20%,Easy,B,Copilot
+P675,07/16/2023 20:24,3,5,Yes,23,Advanced,21-40%,Easy,A,Control
+P427,07/17/2023 03:48,3,4,Yes,16,Intermediate,0-20%,Easy,A,Control
+P927,07/17/2023 04:37,3,2,Yes,32,Intermediate,0-20%,Medium,A,Control
+P858,07/17/2023 04:57,3,5,Yes,16,Intermediate,0-20%,Easy,A,Control
+P950,07/17/2023 05:36,3,3,Yes,13,Intermediate,0-20%,Easy,A,Control
+P523,07/17/2023 07:56,3,1,Yes,23,Beginner,0-20%,Easy,B,Copilot
+P334,07/17/2023 08:53,3,2,Yes,19,Intermediate,0-20%,Medium,B,Copilot
+P907,07/17/2023 09:07,4,12,Yes,21,Advanced,0-20%,Easy,A,Copilot
+P296,07/17/2023 10:44,4,8,Yes,6,Advanced,0-20%,Easy,B,Control
+P859,07/17/2023 12:33,4,8,Yes,16,Intermediate,21-40%,Easy,A,Copilot
+P950,07/17/2023 12:58,4,10,Yes,5,Intermediate,0-20%,Easy,A,Copilot
+P435,07/17/2023 14:46,4,12,Yes,16,Intermediate,0-20%,Easy,B,Control
+P496,07/17/2023 18:19,4,8,Yes,13,Intermediate,21-40%,Easy,A,Copilot
+P296,07/18/2023 07:30,4,11,Yes,5,Advanced,0-20%,Very Easy,B,Control
+P523,07/18/2023 10:41,4,12,Yes,4,Beginner,0-20%,Easy,B,Control
+P427,07/18/2023 11:26,4,7,Yes,3,Intermediate,0-20%,Easy,A,Copilot
+P211,07/18/2023 11:40,4,12,Yes,4,Advanced,0-20%,Easy,A,Copilot
+P375,07/18/2023 13:55,4,8,Yes,54,Intermediate,0-20%,Easy,A,Copilot
+P725,07/18/2023 15:15,4,12,Yes,18,Beginner,41-60%,Easy,A,Copilot
+P667,07/18/2023 15:43,4,12,Yes,86,Novice,21-40%,Easy,B,Control
+P839,07/18/2023 17:03,4,11,Yes,6,Intermediate,0-20%,Very Easy,B,Control
+P375,07/18/2023 17:06,4,7,Yes,23,Intermediate,0-20%,Easy,A,Copilot
+P375,07/18/2023 21:24,4,11,Yes,11,Intermediate,21-40%,Very Easy,A,Copilot
+P859,07/18/2023 23:21,4,7,Yes,9,Intermediate,0-20%,Easy,A,Copilot
+P107,07/19/2023 00:10,4,8,Yes,25,Intermediate,41-60%,Easy,B,Control
+P985,07/19/2023 00:33,4,7,Yes,15,Intermediate,0-20%,Easy,B,Control
+P864,07/19/2023 00:50,4,11,Yes,14,Intermediate,0-20%,Very Easy,A,Copilot
+P680,07/19/2023 01:22,4,8,Yes,15,Advanced,0-20%,Easy,B,Control
+P712,07/19/2023 02:58,4,9,Yes,9,Intermediate,0-20%,Hard,A,Copilot
+P733,07/19/2023 03:11,4,10,Yes,31,Intermediate,0-20%,Easy,A,Copilot
+P938,07/19/2023 05:02,4,11,Yes,30,Intermediate,41-60%,Very Easy,B,Control
+P452,07/19/2023 13:10,4,7,Yes,20,Intermediate,61-80%,Easy,B,Control
+P408,07/19/2023 16:10,4,10,Yes,25,Intermediate,21-40%,Easy,A,Copilot
+P375,07/19/2023 18:33,4,9,Yes,48,Intermediate,21-40%,Hard,A,Copilot
+P427,07/19/2023 18:40,4,10,Yes,6,Intermediate,21-40%,Easy,A,Copilot
+P678,07/19/2023 19:17,4,11,Yes,9,Intermediate,21-40%,Very Easy,A,Copilot
+P387,07/20/2023 00:33,4,8,Yes,12,Intermediate,21-40%,Easy,A,Copilot
+P370,07/20/2023 02:05,4,10,Yes,21,Intermediate,21-40%,Easy,B,Control
+P673,07/20/2023 02:12,4,9,Yes,74,Intermediate,0-20%,Hard,B,Control
+P853,07/20/2023 02:51,4,8,Yes,18,Advanced,21-40%,Easy,B,Control
+P174,07/20/2023 05:36,4,9,Yes,129,Intermediate,0-20%,Hard,A,Copilot
+P361,07/20/2023 06:08,4,7,Yes,21,Intermediate,0-20%,Easy,B,Control
+P725,07/20/2023 06:49,4,8,Yes,14,Beginner,21-40%,Easy,A,Copilot
+P680,07/20/2023 09:31,4,9,Yes,131,Advanced,0-20%,Hard,B,Control
+P119,07/20/2023 10:05,4,11,Yes,17,Intermediate,61-80%,Very Easy,B,Control
+P985,07/20/2023 14:32,4,12,Yes,21,Intermediate,0-20%,Easy,B,Control
+P872,07/20/2023 14:52,4,10,Yes,12,Intermediate,0-20%,Easy,A,Copilot
+P839,07/20/2023 16:11,4,12,Yes,11,Intermediate,0-20%,Easy,B,Control
+P589,07/20/2023 20:37,4,8,Yes,16,Advanced,0-20%,Easy,B,Control
+P352,07/21/2023 00:33,4,10,Yes,18,Advanced,61-80%,Easy,B,Control
+P901,07/21/2023 01:07,4,11,Yes,11,Intermediate,0-20%,Very Easy,A,Copilot
+P864,07/21/2023 05:17,4,12,Yes,10,Intermediate,0-20%,Easy,A,Copilot
+P604,07/21/2023 06:44,4,10,Yes,45,Advanced,81-100%,Easy,B,Control
+P344,07/21/2023 08:59,4,9,Yes,20,Intermediate,41-60%,Hard,B,Control
+P790,07/21/2023 11:39,4,9,Yes,21,Intermediate,41-60%,Hard,B,Control
+P927,07/21/2023 14:11,4,7,Yes,13,Intermediate,0-20%,Easy,A,Copilot
+P673,07/21/2023 14:29,4,11,Yes,5,Intermediate,0-20%,Very Easy,B,Control
+P531,07/21/2023 15:41,4,7,Yes,6,Intermediate,0-20%,Easy,B,Control
+P448,07/21/2023 16:04,4,11,Yes,4,Intermediate,0-20%,Very Easy,A,Copilot
+P856,07/21/2023 16:36,4,10,Yes,5,Novice,0-20%,Easy,A,Copilot
+P914,07/21/2023 16:47,4,9,Yes,73,Beginner,0-20%,Hard,B,Control
+P670,07/22/2023 00:07,4,11,Yes,3,Beginner,0-20%,Very Easy,A,Copilot
+P387,07/22/2023 03:25,4,7,Yes,21,Intermediate,0-20%,Easy,A,Copilot
+P281,07/22/2023 04:54,4,7,Yes,63,Intermediate,0-20%,Easy,B,Control
+P531,07/22/2023 07:09,4,11,Yes,6,Intermediate,21-40%,Very Easy,B,Control
+P768,07/22/2023 07:35,4,11,Yes,12,Intermediate,0-20%,Very Easy,A,Copilot
+P938,07/22/2023 09:58,4,9,Yes,101,Intermediate,21-40%,Hard,B,Control
+P935,07/22/2023 10:32,4,10,Yes,9,Beginner,21-40%,Easy,B,Control
+P914,07/22/2023 12:28,4,7,Yes,9,Beginner,21-40%,Easy,B,Control
+P526,07/22/2023 13:15,4,11,Yes,24,Novice,0-20%,Very Easy,B,Control
+P127,07/22/2023 14:03,4,9,Yes,16,Intermediate,21-40%,Hard,B,Control
+P852,07/22/2023 17:11,4,8,Yes,14,Beginner,0-20%,Easy,A,Copilot
+P533,07/22/2023 20:51,4,10,Yes,13,Advanced,0-20%,Easy,A,Copilot
+P311,07/22/2023 22:21,4,10,Yes,4,Intermediate,0-20%,Easy,A,Copilot
+P769,07/22/2023 22:50,4,11,Yes,8,Advanced,21-40%,Very Easy,B,Control
+P434,07/23/2023 00:27,4,7,Yes,10,Intermediate,0-20%,Easy,A,Copilot
+P908,07/23/2023 00:33,4,8,Yes,47,Beginner,0-20%,Easy,B,Control
+P872,07/23/2023 03:34,4,11,Yes,11,Intermediate,61-80%,Very Easy,A,Copilot
+P717,07/23/2023 05:18,4,11,Yes,6,Intermediate,0-20%,Very Easy,B,Control
+P295,07/23/2023 05:59,4,10,Yes,5,Novice,41-60%,Easy,B,Control
+P948,07/23/2023 06:37,4,9,Yes,32,Intermediate,0-20%,Hard,B,Control
+P158,07/23/2023 07:44,4,10,Yes,64,Advanced,21-40%,Easy,B,Control
+P448,07/23/2023 10:37,4,8,Yes,5,Intermediate,61-80%,Easy,A,Copilot
+P939,07/23/2023 12:23,4,9,Yes,39,Intermediate,0-20%,Hard,B,Control
+P250,07/23/2023 20:32,4,11,Yes,10,Intermediate,0-20%,Very Easy,B,Control
+P233,07/24/2023 01:26,4,12,Yes,44,Advanced,21-40%,Easy,B,Control
+P554,07/24/2023 03:43,4,9,Yes,43,Intermediate,0-20%,Hard,A,Copilot
+P807,07/24/2023 05:43,4,12,Yes,5,Intermediate,21-40%,Easy,A,Copilot
+P975,07/24/2023 05:46,4,11,Yes,5,Advanced,81-100%,Very Easy,A,Copilot
+P985,07/24/2023 08:33,4,8,Yes,26,Intermediate,21-40%,Easy,B,Control
+P950,07/24/2023 08:50,4,11,Yes,3,Intermediate,0-20%,Very Easy,A,Copilot

@@ -1,0 +1,22 @@
+switch	value	place in the paper
+duplicate_keep	"first"	Section 4.7: 6 duplicates removed; which copy stays is not said
+unsolved_source	"survey"	Section 4.7 (22 unsolved removed) and 4.4 (grading of correctness)
+clean_order	"duplicates_then_unsolved"	Section 4.7, order of the text
+arm_source	"design"	Section 3, A/B Testing (page 4): random halves, reversed in week 4
+week3_control_half	"A"	Section 3 (page 4): not printed; labels only
+percent_unit	"data_point"	Formula box (page 11) and Table 1 means over data points
+pair_unit	"participant"	Section 4.8: same set of users in both groups; pairing not described
+pair_summary	"mean"	Section 4.8: not described; the paper's statistic is the mean
+zero_method	"wilcox"	Table 2: not described; software not named
+p_method	"auto"	Table 2: not described; software not named
+quality_rows	"cleaned"	Section 4.7: the 172 points used for all the statistical analysis
+min_nonzero_for_test	5	Table 2, Vulnerabilities: 1 non-zero point, not tested; cut-off ours
+proficiency_merge	{"Novice": "Beginner", "Expert": "Advanced"}	Section 4.9.1, below Table 3 (page 10): stated
+unit_test_diff	"relative"	Section 4.9.2 (page 12): '12.86% more success ratio', relative or points
+unsolved_values (fixed)	settings.json list	Section 4.7: answers of the Solved column read as 'could not solve'; ours
+blank_time_rows (fixed)	dropped and counted in main.txt	Section 4.7 reports none; ours
+outliers (fixed)	kept	Section 4.7, Figure 1 (page 8): 'not excluded from the dataset'; stated
+pair_difference (fixed)	Copilot minus Control	Table 2 hypotheses (pages 9 and 10); sign ours
+W (fixed)	sum of the ranks of positive differences (V of R's wilcox.test)	Table 2: not described; ours
+sample_size (fixed)	both pairs and pairs_nonzero are written	Table 2 'Sample size': which count is not described
+Submitted_At (fixed)	read by pandas, month first; unreadable dates sort last	Section 4.7: not described; ours

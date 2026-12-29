@@ -1,0 +1,6 @@
+Category	Metric	H1_Copilot_is	pairs	pairs_nonzero	W	p_value	Decision	p_method
+Productivity	Total_Time_Spent	less	32.000000	31.000000	102.500000	0.002241	H0 rejected	normal, tie and continuity corrected
+Code Quality	Unit_Test_Success_Ratio	greater	13.000000	13.000000	72.000000	0.034058	H0 rejected	exact
+Code Quality	Bugs	less	13.000000	7.000000	0.000000	0.010068	H0 rejected	normal, tie and continuity corrected
+Code Quality	Code_Smells	less	13.000000	11.000000	5.500000	0.007947	H0 rejected	normal, tie and continuity corrected
+Code Security	Vulnerabilities	less					not tested: 0 non-zero data points	

@@ -1,0 +1,10 @@
+same main.txt
+same table1.tsv
+same table2.tsv
+same table3.tsv
+same kept_rows.csv
+same choices.tsv
+same checks.txt
+same fake surveys.csv
+same fake assignment.csv
+same fake quality.csv

@@ -1,0 +1,8 @@
+caught	P1 wrong filter: unsolved rows kept	40 checks failed: seed 1597: rows kept; seed 1597: Control rows kept; seed 1597: arm of every kept row = generator's arm (rows that differ); seed 1597: mean time Control
+caught	P2 wrong aggregation: percent over the Copilot mean	8 checks failed: seed 1597: improvement percent; seed 1597: Table 3 Beginner; seed 1597: Table 3 Intermediate; seed 1597: Table 3 Advanced
+caught	P2b wrong aggregation: medians in the percent	12 checks failed: seed 1597: mean time Control; seed 1597: mean time Copilot; seed 1597: improvement percent; seed 1597: Table 3 Beginner
+caught	P3 wrong arm: week 4 not reversed	42 checks failed: seed 1597: Control rows kept; seed 1597: arm of every kept row = generator's arm (rows that differ); seed 1597: mean time Control; seed 1597: mean time Copilot
+caught	P4 wrong merge key: quality joined on Problem_ID only	18 checks failed: seed 1597: Unit_Test_Success_Ratio pairs; seed 1597: Unit_Test_Success_Ratio W; seed 1597: Unit_Test_Success_Ratio p; seed 1597: Bugs pairs
+caught	P5 wrong pairing: medians within a participant	2 checks failed: seed 2024: time W; seed 2024: time p
+caught	P6 wrong duplicate rule: last copy kept	15 checks failed: seed 1597: arm of every kept row = generator's arm (rows that differ); seed 1597: mean time Control; seed 1597: mean time Copilot; seed 1597: improvement percent
+7 of 7 planted errors caught

@@ -1,0 +1,14 @@
+Our code, never run on the authors' data.
+inputs: fake
+rows_read	200
+duplicates_removed	6
+unsolved_removed	22
+kept_rows_blank_time_removed	0
+rows_kept	172
+kept_Control	87
+kept_Copilot	85
+quality_rows_matched	118
+mean_Total_Time_Spent_Control	26.7701
+mean_Total_Time_Spent_Copilot	14.9176
+Overall_Productivity_Improvement_pct	44.2750
+Unit_test_success_difference_pct (relative)	10.6087

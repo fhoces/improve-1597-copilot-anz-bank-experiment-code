@@ -1,0 +1,3 @@
+file	public address	date	sha256	note
+paper (arXiv version 2, read only, not an input of the code)	https://arxiv.org/abs/2402.05636v2	2026-12-22 (saved by the census project)	69243c0c56f88b5cab990f3914fb3eea01901edf689b84f8e400e126ec5087f0	the census copy, not downloaded again
+surveys.csv, assignment.csv, quality.csv	none: internal records of the bank	-	-	not public; the code was run on made-up files only (test/make_fake.py)

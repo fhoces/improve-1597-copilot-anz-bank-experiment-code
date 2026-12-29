@@ -1,0 +1,29 @@
+{
+  "_note": "Every open choice of the paper is a switch here. Places in the paper are in out/choices.tsv. Column names of the input files are mapped in 'columns' (our name: name in your file).",
+  "columns": {
+    "surveys": {"Participant_ID": "Participant_ID", "Submitted_At": "Submitted_At", "Week": "Week", "Problem_ID": "Problem_ID",
+                "Solved": "Solved", "Graded_Correct": "Graded_Correct", "Group": "Group",
+                "Total_Time_Spent": "Total_Time_Spent", "Python_Proficiency": "Python_Proficiency",
+                "Debugging_Time_Ratio": "Debugging_Time_Ratio", "Difficulty_Level": "Difficulty_Level"},
+    "assignment": {"Participant_ID": "Participant_ID", "Half": "Half"},
+    "quality": {"Participant_ID": "Participant_ID", "Problem_ID": "Problem_ID",
+                "Unit_Test_Success_Ratio": "Unit_Test_Success_Ratio", "Bugs": "Bugs", "Code_Smells": "Code_Smells",
+                "Vulnerabilities": "Vulnerabilities"}
+  },
+  "unsolved_values": ["No", "no", "N", "FALSE", "False", "0"],
+  "duplicate_keep": "first",
+  "unsolved_source": "survey",
+  "clean_order": "duplicates_then_unsolved",
+  "arm_source": "design",
+  "week3_control_half": "A",
+  "percent_unit": "data_point",
+  "pair_unit": "participant",
+  "pair_summary": "mean",
+  "zero_method": "wilcox",
+  "p_method": "auto",
+  "quality_rows": "cleaned",
+  "min_nonzero_for_test": 5,
+  "proficiency_merge": {"Novice": "Beginner", "Expert": "Advanced"},
+  "unit_test_diff": "relative",
+  "alpha": 0.05
+}

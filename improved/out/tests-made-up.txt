@@ -1,0 +1,63 @@
+passed	seed 1597: duplicates removed	ours=6	independent=6
+passed	seed 1597: unsolved removed	ours=22	independent=22
+passed	seed 1597: rows kept	ours=172	independent=172
+passed	seed 1597: Control rows kept	ours=87	independent=87
+passed	seed 1597: arm of every kept row = generator's arm (rows that differ)	ours=0	independent=0
+passed	seed 1597: mean time Control	ours=26.7701	independent=26.770114942528735
+passed	seed 1597: mean time Copilot	ours=14.9176	independent=14.91764705882353
+passed	seed 1597: improvement percent	ours=44.275	independent=44.27499810572576
+passed	seed 1597: time pairs	ours=32.0	independent=32
+passed	seed 1597: time W	ours=102.5	independent=102.5
+passed	seed 1597: time p	ours=0.002241	independent=0.0022412596719423314
+passed	seed 1597: Unit_Test_Success_Ratio pairs	ours=13.0	independent=13
+passed	seed 1597: Unit_Test_Success_Ratio W	ours=72.0	independent=72.0
+passed	seed 1597: Unit_Test_Success_Ratio p	ours=0.034058	independent=0.0340576171875
+passed	seed 1597: Bugs pairs	ours=13.0	independent=13
+passed	seed 1597: Bugs W	ours=0.0	independent=0.0
+passed	seed 1597: Bugs p	ours=0.010068	independent=0.010068375775173173
+passed	seed 1597: Code_Smells pairs	ours=13.0	independent=13
+passed	seed 1597: Code_Smells W	ours=5.5	independent=5.5
+passed	seed 1597: Code_Smells p	ours=0.007947	independent=0.007947031220803473
+passed	seed 1597: unit test difference, relative	ours=10.6087	independent=10.60871786139963
+passed	seed 1597: Table 3 Beginner	ours=56.3142	independent=56.31424375917768
+passed	seed 1597: Table 3 Intermediate	ours=33.9571	independent=33.95708827275401
+passed	seed 1597: Table 3 Advanced	ours=64.3465	independent=64.34647178627051
+passed	seed 1597: direction: Copilot faster (generator truth)	ours=True	independent=True
+passed	seed 2024: duplicates removed	ours=6	independent=6
+passed	seed 2024: unsolved removed	ours=22	independent=22
+passed	seed 2024: rows kept	ours=172	independent=172
+passed	seed 2024: Control rows kept	ours=89	independent=89
+passed	seed 2024: arm of every kept row = generator's arm (rows that differ)	ours=0	independent=0
+passed	seed 2024: mean time Control	ours=25.5506	independent=25.55056179775281
+passed	seed 2024: mean time Copilot	ours=14.3012	independent=14.301204819277109
+passed	seed 2024: improvement percent	ours=44.0278	independent=44.02782634495767
+passed	seed 2024: time pairs	ours=31.0	independent=31
+passed	seed 2024: time W	ours=61.5	independent=61.5
+passed	seed 2024: time p	ours=0.000658	independent=0.000658309062734274
+passed	seed 2024: Unit_Test_Success_Ratio pairs	ours=17.0	independent=17
+passed	seed 2024: Unit_Test_Success_Ratio W	ours=127.0	independent=127.0
+passed	seed 2024: Unit_Test_Success_Ratio p	ours=0.0075	independent=0.00749969482421875
+passed	seed 2024: Bugs pairs	ours=17.0	independent=17
+passed	seed 2024: Bugs W	ours=32.0	independent=32.0
+passed	seed 2024: Bugs p	ours=0.481721	independent=0.4817209110229632
+passed	seed 2024: Code_Smells pairs	ours=17.0	independent=17
+passed	seed 2024: Code_Smells W	ours=0.0	independent=0.0
+passed	seed 2024: Code_Smells p	ours=0.000783	independent=0.0007827011290012741
+passed	seed 2024: unit test difference, relative	ours=3.8729	independent=3.8729380641145448
+passed	seed 2024: Table 3 Beginner	ours=31.4964	independent=31.49641577060932
+passed	seed 2024: Table 3 Intermediate	ours=42.9843	independent=42.984293193717285
+passed	seed 2024: Table 3 Advanced	ours=48.0532	independent=48.05317179875483
+passed	seed 2024: direction: Copilot faster (generator truth)	ours=True	independent=True
+passed	exact p, n 8, less	ours=0.0390625	independent=0.0390625
+passed	exact W, n 8, less	ours=5.0	independent=5.0
+passed	exact p, n 8, greater	ours=0.97265625	independent=0.97265625
+passed	exact W, n 8, greater	ours=5.0	independent=5.0
+passed	exact p, n 17, less	ours=3.814697265625e-05	independent=3.814697265625e-05
+passed	exact W, n 17, less	ours=3.0	independent=3.0
+passed	exact p, n 17, greater	ours=0.9999771118164062	independent=0.9999771118164062
+passed	exact W, n 17, greater	ours=3.0	independent=3.0
+passed	exact p, n 22, less	ours=0.00018095970153808594	independent=0.00018095970153808594
+passed	exact W, n 22, less	ours=24.0	independent=24.0
+passed	exact p, n 22, greater	ours=0.9998476505279541	independent=0.9998476505279541
+passed	exact W, n 22, greater	ours=24.0	independent=24.0
+62 passed, 0 failed

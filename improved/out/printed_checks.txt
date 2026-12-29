@@ -1,0 +1,13 @@
+(a) percent from Table 1 means	42.3499	printed 42.34 (Formula box, page 11)	within 4 percent, does not round to the printed digits; range from the rounding of the two means 42.324 to 42.375: inside
+(a) percent from Table 1 means	42.3499	printed 42.36 (Section 4.9.1 text (page 11) and conclusion)	within 4 percent, does not round to the printed digits; range from the rounding of the two means 42.324 to 42.375: inside
+(b) t3_beginner	52.2671	printed 52.27	match
+(b) t3_intermediate	41.6084	printed 41.6	match
+(b) t3_advanced	40.4822	printed 40.48	match
+(c) collected minus duplicates minus unsolved	172	printed 172	match
+(c) t1_proficiency sums Control, Copilot, total	82, 90, 172	printed kept 172	match
+(c) t1_debugging sums Control, Copilot, total	82, 90, 172	printed kept 172	match
+(c) t1_difficulty sums Control, Copilot, total	82, 90, 172	printed kept 172	match
+(d) w_time n 22 W 26 H1 less	exact 0.000252; normal with continuity, no ties 0.000584	printed 0.001	exact differs; normal rounds to printed (diagnostic: ties and zeros not printed)
+(d) w_unit n 17 W 98 H1 greater	exact 0.164474; normal with continuity, no ties 0.160087	printed 0.06	exact differs; normal differs (diagnostic: ties and zeros not printed)
+(d) w_bugs n 17 W 0 H1 less	exact 0.000008; normal with continuity, no ties 0.000161	printed 0.033	exact differs; normal differs (diagnostic: ties and zeros not printed)
+(d) w_smells n 17 W 10 H1 less	exact 0.000328; normal with continuity, no ties 0.000891	printed 0.007	exact differs; normal differs (diagnostic: ties and zeros not printed)

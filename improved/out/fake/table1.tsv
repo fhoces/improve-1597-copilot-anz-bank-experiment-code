@@ -1,0 +1,22 @@
+variable	row	Control	Copilot
+Total_Time_Spent	N	87.0000	85.0000
+Total_Time_Spent	Min.	4.0000	3.0000
+Total_Time_Spent	1st Quartile	11.0000	8.0000
+Total_Time_Spent	Median	20.0000	12.0000
+Total_Time_Spent	Mean	26.7701	14.9176
+Total_Time_Spent	3rd Quartile	38.0000	17.0000
+Total_Time_Spent	Max.	131.0000	129.0000
+Python_Proficiency	Advanced	14.0000	12.0000
+Python_Proficiency	Beginner	9.0000	7.0000
+Python_Proficiency	Expert	2.0000	5.0000
+Python_Proficiency	Intermediate	56.0000	59.0000
+Python_Proficiency	Novice	6.0000	2.0000
+Debugging_Time_Ratio	0-20%	48.0000	50.0000
+Debugging_Time_Ratio	21-40%	25.0000	19.0000
+Debugging_Time_Ratio	41-60%	9.0000	8.0000
+Debugging_Time_Ratio	61-80%	3.0000	6.0000
+Debugging_Time_Ratio	81-100%	2.0000	2.0000
+Difficulty_Level	Easy	62.0000	66.0000
+Difficulty_Level	Hard	9.0000	4.0000
+Difficulty_Level	Medium	6.0000	5.0000
+Difficulty_Level	Very Easy	10.0000	10.0000
