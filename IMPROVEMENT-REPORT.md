@@ -5,14 +5,14 @@
 | Study | The Impact of AI Tool on Engineering at ANZ Bank: An Empirical Study on GitHub Copilot within Corporate Environment |
 | Authors | Sayan Chatterjee, Ching Louis Liu, Gareth Rowland and Tim Hogarth, 2024 |
 | Version used | arXiv 2402.05636, version 2 of 17 April 2024, https://arxiv.org/abs/2402.05636v2 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: the code now exists; it cannot run on the authors' data, which are internal records of the bank; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: the code now exists; it cannot run on the authors' data, which are internal records of the bank; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Opus 5.5 (search, code and tests), under the census project's improvement protocol |
 | Cost | 3.98 dollars at API list prices: 2.10 for the searches, the code and its checks and 1.88 for the second check and this repository |
 
 ## 1. Summary
-The paper describes its experiment and its analysis in detail, and no code or data have been published: the survey answers, unit test results and code reviews are internal records of the bank. This improvement adds Python code, written from the paper, that goes from the per-challenge survey records of the experiment to its main result (engineers with GitHub Copilot spent 42.34 percent less time per problem than without it, page 11) and to the one-sided Wilcoxon signed rank tests of Table 2. **It has no result: it has never been run on the bank's data, and the made-up files it was tested on give no number of the paper.** The score moves from 3 to 4 because the code now exists, and for no other reason.
+The paper describes its experiment and its analysis in detail, and no code or data have been published: the survey answers, unit test results and code reviews are internal records of the bank. This improvement adds Python code, written from the paper, that goes from the per-challenge survey records of the experiment to its main result (engineers with GitHub Copilot spent 42.34 percent less time per problem than without it, page 11) and to the one-sided Wilcoxon signed rank tests of Table 2. **It has no result: it has never been run on the bank's data, and the made-up files it was tested on give no number of the paper.** The score moves from 2 to 3 because the code now exists, and for no other reason.
 
 ## 2. What the authors published
 The paper, on arXiv (versions 1 and 2, word for word the same apart from two words of the title) and in the AIRCC conference proceedings (CSIT volume 14, number 7). No code, no data and no supplement. Searches when the study was scored (22 and 23 December 2026): the arXiv page, the publisher's page, GitHub, Zenodo, DataCite, Hugging Face; OSF, Harvard Dataverse and openICPSR refused or failed then. Searched again on 29 December 2026: the DataCite index by title, authors and DOI (it covers Harvard Dataverse, openICPSR, Zenodo, Dryad, Mendeley Data, figshare and OSF): nothing; three GitHub repository searches ("ANZ copilot experiment", "copilot ANZ bank", "anz github copilot"): nothing; the arXiv page: still version 2, with no link to code or data.
